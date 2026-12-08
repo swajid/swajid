@@ -223,3 +223,4 @@ The lone and level sands stretch far away.
 
 — Percy Shelley, "Ozymandias" (1819)
 ```
+![img](rook-coffee.png)
