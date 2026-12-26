@@ -17,6 +17,7 @@ Here are some ideas to get you started:
 # 📚 What I'm Currently Reading Or Re-Reading (Non-Fiction)
 
 <!--[![img](what-im-reading-or-re-reading-winter-2026-updated-updated.png)](https://www.instagram.com/reel/DVHDTTYigbH/)-->
+![img](spring2027-opus.png)
 ![img](what-im-reading-or-re-reading-winter-2026.png)
 ![img](fall-2026-winter-2027.png)
 [![img](art-and-sci-of-making-things.png)](https://www.youtube.com/watch?v=OZ01MH9BQqk)
