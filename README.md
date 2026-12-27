@@ -1,5 +1,6 @@
 ### Hi there 👋
 ![img](bioinformaticist.png)
+![img](some-posts-that-are-my-all-time-favorites.png)
 <!--
 **swajid/swajid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
