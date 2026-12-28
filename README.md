@@ -124,8 +124,10 @@ Here are some ideas to get you started:
 ![img](rutgers-igem_bacterial-etch-a-sketch.png)
 ![img](rutgers-igem_bacterial-full-adder-logo.png)
 ![img](rutgers-igem_bacterial-full-adder-circuit-2011.png)
-## The value of this OSS software is not nothing:
-## MYSIS => I/We got $15k of funding from the Rutgers Dept. of Computer Science for our (my team's) stipends in 2011
+## The value of this open-source software is not nothing:
+## MYSIS => I/We earned $15k of funding from the Rutgers Dept. of Computer Science for our (my team's) stipends in 2011
+## because from the beginning I had decided I could lead both a wet-lab & also a software team
+## and both areas ended up funding us (generally industry for wet-lab)
 ![img](rutgers-igem-mysis.png)
 
 ## 🧬 Rutgers Bhattacharya Algal Genomics Lab - Bioinformaticist (Jan 2012 - May 2014)
