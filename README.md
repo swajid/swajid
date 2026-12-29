@@ -236,3 +236,9 @@ The lone and level sands stretch far away.
 ![img](and-listen-to-zayn-mailk-in-the-background-pt2.png)
 ![img](and-listen-to-zayn-mailk-in-the-background-pt3.png)
 ![img](and-listen-to-zayn-mailk-in-the-background-pt4.png)
+
+# if you plagiarized your thesis --
+# ("copied or taken from someone else's words, ideas, 
+# or work and passed off as your own without proper credit")
+# even if you apologized i cannot be around that
+# i cannot accept anything from you, nothing no prizes/money
