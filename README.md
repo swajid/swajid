@@ -242,6 +242,7 @@ The lone and level sands stretch far away.
 # or work and passed off as your own without proper credit")
 # even if you apologized i cannot be around that
 # i cannot accept anything from you, nothing no prizes/money
-# i know how to copy & paste, but i don't do that!
-
+# i know how to copy & paste already, but i don't do that!
+# im going to SCREAM -- all the pictures on that website
+# everyone has a bad photoshop filter on, OK!
 ![img](mulaney-from-dec-28-2026.png)
