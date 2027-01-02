@@ -1,6 +1,7 @@
 ### Hi there 👋
 ![img](bioinformaticist.png)
 ![img](some-posts-that-are-my-all-time-favorites.png)
+![img](we-solve-equations-at-dawn.png)
 <!--
 **swajid/swajid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -236,7 +237,7 @@ The lone and level sands stretch far away.
 ![img](and-listen-to-zayn-mailk-in-the-background-pt2.png)
 ![img](and-listen-to-zayn-mailk-in-the-background-pt3.png)
 ![img](and-listen-to-zayn-mailk-in-the-background-pt4.png)
-
+<!--
 # if you plagiarized your thesis --
 # ("copied or taken from someone else's words, ideas, 
 # or work and passed off as your own without proper credit")
@@ -245,4 +246,5 @@ The lone and level sands stretch far away.
 # i know how to copy & paste already, but i don't do that!
 # im going to SCREAM -- all the pictures on that website
 # everyone has a bad photoshop filter on, OK!
+-->
 ![img](mulaney-from-dec-28-2026.png)
