@@ -1,7 +1,7 @@
 ### Hi there 👋
+![img](we-solve-equations-at-dawn.png)
 ![img](bioinformaticist.png)
 ![img](some-posts-that-are-my-all-time-favorites.png)
-![img](we-solve-equations-at-dawn.png)
 <!--
 **swajid/swajid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -247,4 +247,5 @@ The lone and level sands stretch far away.
 # im going to SCREAM -- all the pictures on that website
 # everyone has a bad photoshop filter on, OK!
 -->
+![img](mulaney-from-dec-28-2026-pt2.png)
 ![img](mulaney-from-dec-28-2026.png)
